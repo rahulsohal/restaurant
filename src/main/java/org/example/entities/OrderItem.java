@@ -1,0 +1,1 @@
+package org.example.entities;import lombok.Getter;@Getterpublic class OrderItem {    private Long itemId;    private int quantity;    private double priceAtOrderTime;    public OrderItem(Long itemId, int quantity, double priceAtOrderTime) {        this.itemId = itemId;        this.quantity = quantity;        this.priceAtOrderTime = priceAtOrderTime;    }}

@@ -1,0 +1,1 @@
+package org.example.service;import org.example.entities.Customer;import org.example.entities.Order;import java.util.List;import java.util.Map;public interface OrderService {    public void placeOrder(Order order);    public void cancelOrder(Order order);    public Order viewStatus(Order order);    public Map<Long, List<Order>> showHistory(Customer user);}

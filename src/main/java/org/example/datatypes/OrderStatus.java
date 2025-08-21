@@ -1,0 +1,1 @@
+package org.example.datatypes;public enum OrderStatus {    PLACED, PREPARING, READY, DELIVERED, CANCELLED;}
